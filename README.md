@@ -79,20 +79,89 @@ A browser-based development console with a companion Android terminal.
 <details>
 <summary><strong>Explore 12 more projects</strong></summary>
 
-| Project | Tech stack | Links |
-| :--- | :--- | :--- |
-| **FolderGate**<br>Approve file operations from editors and AI clients on Windows. | TypeScript · C# · Inno Setup | [Repo](https://github.com/lenluarun/F) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/foldergate/) |
-| **Lenlu LLM**<br>Use one local model setup from a browser, terminal, or CLI. | Python · Ollama · Flask · Rich | [Repo](https://github.com/lenluarun/LLM) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-llm/) |
-| **Lenlu Tools Installer**<br>Browse Linux tool packs and preview package installation plans. | Python · Rich | [Repo](https://github.com/lenluarun/Tool1) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tool1/) |
-| **Tillmark**<br>Manage retail, e-commerce, and event clients in a shared commerce workspace. | TypeScript · React · Express · PostgreSQL | [Repo](https://github.com/lenluarun/saas1) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tillmark/) |
-| **Open Global Download**<br>Browse software listings, release details, and download mirrors. | TypeScript · Vite · Cloudflare Workers | [Private repo](https://github.com/lenluarun/ogd) · [Live catalog ↗](https://ogd.lenlu.me/) |
-| **E2C-GDG**<br>Explore Team E2C’s hackathon walkthrough of its video analytics pipeline. | HTML · CSS · JavaScript | [Repo](https://github.com/lenluarun/E2C-GDG) · [Live showcase ↗](https://gdg.lenlu.me/) |
-| **E2C-CCTV**<br>Review video analytics alerts alongside camera evidence. | Python · FastAPI · React | [Private repo](https://github.com/lenluarun/E2C-CCTV) · [Live showcase ↗](https://sih.lenlu.me/) |
-| **Ducky Toolkit**<br>Collect system diagnostics and inventory on Windows and Linux. | Windows batch · Shell | [Private repo](https://github.com/lenluarun/Ducky) |
-| **Eagle**<br>A fork of NVIDIA’s vision-language research project. | Python · PyTorch | [Repo](https://github.com/lenluarun/Eagle) · [Upstream research ↗](https://nvlabs.github.io/Eagle/) |
-| **Introduction to GitHub**<br>Practice branching, commits, and pull requests in a guided course. | Git · GitHub Actions · Markdown | [Repo](https://github.com/lenluarun/introduction-to-github) |
-| **Portfolio**<br>Browse project briefings, live previews, and my résumé. | Next.js · React · TypeScript | [Private repo](https://github.com/lenluarun/Resume) · [Live portfolio ↗](https://lenlu.me/) |
-| **GitHub profile**<br>The source for this profile and its branded project cards. | Markdown · HTML · SVG | [Repo](https://github.com/lenluarun/lenluarun) · [Profile ↗](https://github.com/lenluarun) |
+<table><tr>
+<td width="130"><a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/foldergate/"><img src="./assets/archive/f.webp" width="120" alt="FolderGate preview"></a></td>
+<td><strong>FolderGate</strong><br>Approve file operations from editors and AI clients on Windows.<br>
+<img alt="TypeScript" src="https://img.shields.io/static/v1?label=&amp;message=TypeScript&amp;color=1A54D4&amp;style=flat-square"> <img alt="C#" src="https://img.shields.io/static/v1?label=&amp;message=C%23&amp;color=1A54D4&amp;style=flat-square"> <img alt="Inno Setup" src="https://img.shields.io/static/v1?label=&amp;message=Inno%20Setup&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/F">Repo</a> &nbsp;·&nbsp; <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/foldergate/">Project site ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-llm/"><img src="./assets/archive/llm.webp" width="120" alt="Lenlu LLM preview"></a></td>
+<td><strong>Lenlu LLM</strong><br>Use one local model setup from a browser, terminal, or CLI.<br>
+<img alt="Python" src="https://img.shields.io/static/v1?label=&amp;message=Python&amp;color=1A54D4&amp;style=flat-square"> <img alt="Ollama" src="https://img.shields.io/static/v1?label=&amp;message=Ollama&amp;color=1A54D4&amp;style=flat-square"> <img alt="Flask" src="https://img.shields.io/static/v1?label=&amp;message=Flask&amp;color=1A54D4&amp;style=flat-square"> <img alt="Rich" src="https://img.shields.io/static/v1?label=&amp;message=Rich&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/LLM">Repo</a> &nbsp;·&nbsp; <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-llm/">Project site ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tool1/"><img src="./assets/archive/tool1.webp" width="120" alt="Lenlu Tools Installer preview"></a></td>
+<td><strong>Lenlu Tools Installer</strong><br>Browse Linux tool packs and preview package installation plans.<br>
+<img alt="Python" src="https://img.shields.io/static/v1?label=&amp;message=Python&amp;color=1A54D4&amp;style=flat-square"> <img alt="Rich" src="https://img.shields.io/static/v1?label=&amp;message=Rich&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/Tool1">Repo</a> &nbsp;·&nbsp; <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tool1/">Project site ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tillmark/"><img src="./assets/archive/saas1.webp" width="120" alt="Tillmark preview"></a></td>
+<td><strong>Tillmark</strong><br>Manage retail, e-commerce, and event clients in a shared commerce workspace.<br>
+<img alt="TypeScript" src="https://img.shields.io/static/v1?label=&amp;message=TypeScript&amp;color=1A54D4&amp;style=flat-square"> <img alt="React" src="https://img.shields.io/static/v1?label=&amp;message=React&amp;color=1A54D4&amp;style=flat-square"> <img alt="Express" src="https://img.shields.io/static/v1?label=&amp;message=Express&amp;color=1A54D4&amp;style=flat-square"> <img alt="PostgreSQL" src="https://img.shields.io/static/v1?label=&amp;message=PostgreSQL&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/saas1">Repo</a> &nbsp;·&nbsp; <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tillmark/">Project site ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://ogd.lenlu.me/"><img src="./assets/archive/ogd.webp" width="120" alt="Open Global Download preview"></a></td>
+<td><strong>Open Global Download</strong><br>Browse software listings, release details, and download mirrors.<br>
+<img alt="TypeScript" src="https://img.shields.io/static/v1?label=&amp;message=TypeScript&amp;color=1A54D4&amp;style=flat-square"> <img alt="Vite" src="https://img.shields.io/static/v1?label=&amp;message=Vite&amp;color=1A54D4&amp;style=flat-square"> <img alt="Cloudflare Workers" src="https://img.shields.io/static/v1?label=&amp;message=Cloudflare%20Workers&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/ogd">Private repo</a> &nbsp;·&nbsp; <a href="https://ogd.lenlu.me/">Live catalog ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://gdg.lenlu.me/"><img src="./assets/archive/e2c-gdg.webp" width="120" alt="E2C-GDG preview"></a></td>
+<td><strong>E2C-GDG</strong><br>Explore Team E2C’s hackathon walkthrough of its video analytics pipeline.<br>
+<img alt="HTML" src="https://img.shields.io/static/v1?label=&amp;message=HTML&amp;color=1A54D4&amp;style=flat-square"> <img alt="CSS" src="https://img.shields.io/static/v1?label=&amp;message=CSS&amp;color=1A54D4&amp;style=flat-square"> <img alt="JavaScript" src="https://img.shields.io/static/v1?label=&amp;message=JavaScript&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/E2C-GDG">Repo</a> &nbsp;·&nbsp; <a href="https://gdg.lenlu.me/">Live showcase ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://sih.lenlu.me/"><img src="./assets/archive/e2c-cctv.webp" width="120" alt="E2C-CCTV preview"></a></td>
+<td><strong>E2C-CCTV</strong><br>Review video analytics alerts alongside camera evidence.<br>
+<img alt="Python" src="https://img.shields.io/static/v1?label=&amp;message=Python&amp;color=1A54D4&amp;style=flat-square"> <img alt="FastAPI" src="https://img.shields.io/static/v1?label=&amp;message=FastAPI&amp;color=1A54D4&amp;style=flat-square"> <img alt="React" src="https://img.shields.io/static/v1?label=&amp;message=React&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/E2C-CCTV">Private repo</a> &nbsp;·&nbsp; <a href="https://sih.lenlu.me/">Live showcase ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://github.com/lenluarun/Ducky"><img src="./assets/archive/ducky.webp" width="120" alt="Ducky Toolkit project emblem"></a></td>
+<td><strong>Ducky Toolkit</strong><br>Collect system diagnostics and inventory on Windows and Linux.<br>
+<img alt="Windows batch" src="https://img.shields.io/static/v1?label=&amp;message=Windows%20batch&amp;color=1A54D4&amp;style=flat-square"> <img alt="Shell" src="https://img.shields.io/static/v1?label=&amp;message=Shell&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/Ducky">Private repo</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://nvlabs.github.io/Eagle/"><img src="./assets/archive/eagle.webp" width="120" alt="Eagle preview"></a></td>
+<td><strong>Eagle</strong><br>A fork of NVIDIA’s vision-language research project.<br>
+<img alt="Python" src="https://img.shields.io/static/v1?label=&amp;message=Python&amp;color=1A54D4&amp;style=flat-square"> <img alt="PyTorch" src="https://img.shields.io/static/v1?label=&amp;message=PyTorch&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/Eagle">Repo</a> &nbsp;·&nbsp; <a href="https://nvlabs.github.io/Eagle/">Upstream research ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://github.com/lenluarun/introduction-to-github"><img src="./assets/archive/introduction-to-github.webp" width="120" alt="Introduction to GitHub project emblem"></a></td>
+<td><strong>Introduction to GitHub</strong><br>Practice branching, commits, and pull requests in a guided course.<br>
+<img alt="Git" src="https://img.shields.io/static/v1?label=&amp;message=Git&amp;color=1A54D4&amp;style=flat-square"> <img alt="GitHub Actions" src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20Actions&amp;color=1A54D4&amp;style=flat-square"> <img alt="Markdown" src="https://img.shields.io/static/v1?label=&amp;message=Markdown&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/introduction-to-github">Repo</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://lenlu.me/"><img src="./assets/archive/resume.webp" width="120" alt="Portfolio preview"></a></td>
+<td><strong>Portfolio</strong><br>Browse project briefings, live previews, and my résumé.<br>
+<img alt="Next.js" src="https://img.shields.io/static/v1?label=&amp;message=Next.js&amp;color=1A54D4&amp;style=flat-square"> <img alt="React" src="https://img.shields.io/static/v1?label=&amp;message=React&amp;color=1A54D4&amp;style=flat-square"> <img alt="TypeScript" src="https://img.shields.io/static/v1?label=&amp;message=TypeScript&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/Resume">Private repo</a> &nbsp;·&nbsp; <a href="https://lenlu.me/">Live portfolio ↗</a></td>
+</tr></table>
+
+<table><tr>
+<td width="130"><a href="https://github.com/lenluarun"><img src="./assets/archive/lenluarun.webp" width="120" alt="GitHub profile preview"></a></td>
+<td><strong>GitHub profile</strong><br>The source for this profile and its branded project cards.<br>
+<img alt="Markdown" src="https://img.shields.io/static/v1?label=&amp;message=Markdown&amp;color=1A54D4&amp;style=flat-square"> <img alt="HTML" src="https://img.shields.io/static/v1?label=&amp;message=HTML&amp;color=1A54D4&amp;style=flat-square"> <img alt="SVG" src="https://img.shields.io/static/v1?label=&amp;message=SVG&amp;color=1A54D4&amp;style=flat-square"><br>
+<a href="https://github.com/lenluarun/lenluarun">Repo</a> &nbsp;·&nbsp; <a href="https://github.com/lenluarun">Profile ↗</a></td>
+</tr></table>
 
 </details>
 
