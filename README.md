@@ -46,7 +46,7 @@ Browser utilities for media conversion, document processing and everyday develop
 
 `JavaScript` · `HTML` · `CSS`
 
-**[Browse tools ↗](https://dev-use.pages.dev)** &nbsp; · &nbsp; [Source repository](https://github.com/lenluarun/dev-use)
+**[Browse tools ↗](https://dev-use.pages.dev)** &nbsp; · &nbsp; [Source repository](https://github.com/lenluarun/MT-hub)
 
 </td></tr></table>
 
@@ -74,12 +74,25 @@ A browser-based development console with a companion Android terminal.
 
 </td></tr></table>
 
-<details>
-<summary><strong>Three more projects to explore</strong></summary>
+## Mission archive
 
-- **[FolderGate](https://github.com/lenluarun/F)** gives Windows users a native dialog to review file operations requested by editors and AI clients.
-- **[Lenlu LLM](https://github.com/lenluarun/LLM)** puts a browser app, a Rich terminal interface, and a command-line chat client on the same local Ollama setup.
-- **[Open Global Download](https://ogd.lenlu.me/)** brings software releases and download mirrors together in a TypeScript storefront.
+<details>
+<summary><strong>Explore 12 more projects</strong></summary>
+
+| Project | Tech stack | Links |
+| :--- | :--- | :--- |
+| **FolderGate**<br>Approve file operations from editors and AI clients on Windows. | TypeScript · C# · Inno Setup | [Repo](https://github.com/lenluarun/F) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/foldergate/) |
+| **Lenlu LLM**<br>Use one local model setup from a browser, terminal, or CLI. | Python · Ollama · Flask · Rich | [Repo](https://github.com/lenluarun/LLM) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-llm/) |
+| **Lenlu Tools Installer**<br>Browse Linux tool packs and preview package installation plans. | Python · Rich | [Repo](https://github.com/lenluarun/Tool1) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tool1/) |
+| **Tillmark**<br>Manage retail, e-commerce, and event clients in a shared commerce workspace. | TypeScript · React · Express · PostgreSQL | [Repo](https://github.com/lenluarun/saas1) · [Project site ↗](https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/tillmark/) |
+| **Open Global Download**<br>Browse software listings, release details, and download mirrors. | TypeScript · Vite · Cloudflare Workers | [Private repo](https://github.com/lenluarun/ogd) · [Live catalog ↗](https://ogd.lenlu.me/) |
+| **E2C-GDG**<br>Explore Team E2C’s hackathon walkthrough of its video analytics pipeline. | HTML · CSS · JavaScript | [Repo](https://github.com/lenluarun/E2C-GDG) · [Live showcase ↗](https://gdg.lenlu.me/) |
+| **E2C-CCTV**<br>Review video analytics alerts alongside camera evidence. | Python · FastAPI · React | [Private repo](https://github.com/lenluarun/E2C-CCTV) · [Live showcase ↗](https://sih.lenlu.me/) |
+| **Ducky Toolkit**<br>Collect system diagnostics and inventory on Windows and Linux. | Windows batch · Shell | [Private repo](https://github.com/lenluarun/Ducky) |
+| **Eagle**<br>A fork of NVIDIA’s vision-language research project. | Python · PyTorch | [Repo](https://github.com/lenluarun/Eagle) · [Upstream research ↗](https://nvlabs.github.io/Eagle/) |
+| **Introduction to GitHub**<br>Practice branching, commits, and pull requests in a guided course. | Git · GitHub Actions · Markdown | [Repo](https://github.com/lenluarun/introduction-to-github) |
+| **Portfolio**<br>Browse project briefings, live previews, and my résumé. | Next.js · React · TypeScript | [Private repo](https://github.com/lenluarun/Resume) · [Live portfolio ↗](https://lenlu.me/) |
+| **GitHub profile**<br>The source for this profile and its branded project cards. | Markdown · HTML · SVG | [Repo](https://github.com/lenluarun/lenluarun) · [Profile ↗](https://github.com/lenluarun) |
 
 </details>
 
