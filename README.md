@@ -12,6 +12,8 @@ I’m **Arunesh R., owner of Lenlu Groups**. I build software for the browser, t
 
 I study computer science with a focus on AI and machine learning at **BSA Crescent Institute of Science and Technology** through the **NIAT** program.
 
+![Engineering workbench showing how lecture audio, sensor readings, and media streams are processed in three projects](./assets/workbench.svg)
+
 ## Project select
 
 <table><tr><td>
